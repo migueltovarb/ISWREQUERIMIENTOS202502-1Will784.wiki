@@ -1,32 +1,32 @@
 
 **FOTO**
 
-###
+***
 
 **Ingenieria de Software - Proyecto de Requerimientos**  
 
-###
+***
 
 **Sistema de Gestión Académica**  
 
-###
+***
 
 **Autor:** William Eduardo Cando Cuarán.
 
-###
+***
 
 **FOTO**
 
-###
+***
 
 **EMAIL:** william.cando@campusucc.edu.co
 Estudiante Ingeniería de Software
 
-###
+***
 
 **Propósito del Proyecto:**
 
-###
+***
 
 La Plataforma de Inscripción a Cursos Universitarios tiene como propósito digitalizar y optimizar el proceso académico de inscripción dentro de la universidad. El sistema permitirá a los estudiantes consultar la oferta de cursos, revisar horarios y cupos disponibles en tiempo real, realizar inscripciones y recibir confirmaciones automáticas por correo electrónico.
 
