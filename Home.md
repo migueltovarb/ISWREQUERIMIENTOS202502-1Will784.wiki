@@ -1,9 +1,8 @@
 
-**FOTO**
+<img width="530" height="183" alt="Logo U" src="https://github.com/user-attachments/assets/2a5fc6d5-6c00-420a-afaf-f65098778c42" />
 
-***
 
-**Ingenieria de Software - Proyecto de Requerimientos**  
+**Ingenieria de Software - Proyecto de Requerimientos - Segundo Semestre**  
 
 ***
 
@@ -17,7 +16,7 @@
 
 **FOTO**
 
-***
+
 
 **EMAIL:** william.cando@campusucc.edu.co
 
