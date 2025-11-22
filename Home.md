@@ -8,7 +8,7 @@
 
 **Autor:** William Eduardo Cando Cua
 
-**EMAIL:** william.cando@campusucc.edu.co
+**Email:** william.cando@campusucc.edu.co
 
 Estudiante Ingeniería de Software
 
